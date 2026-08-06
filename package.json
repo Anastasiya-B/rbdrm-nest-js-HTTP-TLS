@@ -1,0 +1,26 @@
+{
+  "name": "rbdrm-nest-js-http-tls",
+  "version": "1.0.0",
+  "description": "Robotdreams course. HW-3",
+  "scripts": {
+    "dev:http": "tsx src/server.ts",
+    "dev:https": "tsx src/https-server.ts",
+    "build": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anastasiya-B/rbdrm-nest-js-HTTP-TLS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Anastasiya-B/rbdrm-nest-js-HTTP-TLS/issues"
+  },
+  "homepage": "https://github.com/Anastasiya-B/rbdrm-nest-js-HTTP-TLS#readme",
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.9",
+    "typescript": "^7.0.2"
+  }
+}
