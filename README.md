@@ -71,10 +71,16 @@ curl -vk https://localhost:3001/
 ## Check TLS certificate
 
 ```bash
-openssl s_client -connect localhost:3443 -servername localhost
+openssl s_client -connect localhost:3001 -servername localhost
 ```
 
-The certificate is self-signed, so OpenSSL will show a verification warning.
+Output:
+
+```text
+Verify return code: 18 (self-signed certificate)
+```
+
+Code `18` means that the certificate is self-signed and is not trusted by a known Certificate Authority.
 
 ## Build
 
